@@ -1,0 +1,126 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="fr" lang="fr">
+	<head>
+		<meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/>
+		<title>Carte Polynésie française</title>
+		<link rel="stylesheet" type="text/css" href="css/style.css" />
+		<script type="text/javaScript">
+		<!--
+			function MM_reloadPage(init) {  //reloads the window if Nav4 resized
+			  if (init==true) with (navigator) {if ((appName=="Netscape")&&(parseInt(appVersion)==4)) {
+				document.MM_pgW=innerWidth; document.MM_pgH=innerHeight; onresize=MM_reloadPage; }}
+			  else if (innerWidth!=document.MM_pgW || innerHeight!=document.MM_pgH) location.reload();
+			}
+			MM_reloadPage(true);
+
+			function MM_findObj(n, d) { //v4.01
+			  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+				d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+			  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+			  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+			  if(!x && d.getElementById) x=d.getElementById(n); return x;
+			}
+
+			function MM_showHideLayers() { //v6.0
+			  var i,p,v,obj,args=MM_showHideLayers.arguments;
+			  for (i=0; i<(args.length-2); i+=3) if ((obj=MM_findObj(args[i]))!=null) { v=args[i+2];
+				if (obj.style) { obj=obj.style; v=(v=='show')?'visible':(v=='hide')?'hidden':v; }
+				obj.visibility=v; }
+			}
+
+			function MM_openBrWindow(theURL,winName,features) { //v2.0
+			  window.open(theURL,winName,features);
+			}
+		-->
+		</script>
+		<script type="text/javascript" src="restauration/restauration.js"></script>
+	</head>
+
+	<body>
+		<div id="cartePacifique">
+			<div id="triangle">
+				<img src="images/carte-pacifique035.jpg" alt="Carte du pacifique" usemap="#MapMapMap" /> 
+				<div id="tonga">
+					<img src="images/cartes/tonga.jpg" alt="Carte des Tonga" usemap="#Map4" />
+				</div>
+				<div id="nlle">
+					<img src="images/cartes/nlleZelande.jpg" alt="Carte de la Nouvelle zélande" usemap="#Map5" />
+				</div>
+				<div id="hawaii">
+					<img src="images/cartes/hawaii.jpg" alt="Carte d'Hawaii" usemap="#Map6" />
+				</div>
+				<div id="paques">
+					<img src="images/cartes/iledepaque.jpg" alt="Carte de l'île de Pâques" usemap="#Map7" />
+				</div>
+				<div id="samoa">
+					<!-- carte des Samoa : image absente du site dès 2006, aucun lien ne l'affichait -->
+				</div>
+				<p>
+					<map name="MapMapMap" id="MapMapMap">
+						<area alt="" shape="rect" coords="315,70,460,118" href="#" onclick="MM_showHideLayers('hawaii','','show')" />
+						<area alt="" shape="rect" coords="529,331,641,377" href="#" onclick="MM_showHideLayers('paques','','show')" />
+						<area alt="" shape="rect" coords="183,294,298,335" href="#" onclick="MM_showHideLayers('tonga','','show')" />
+						<area alt="" shape="rect" coords="131,416,265,463" href="#" onclick="MM_showHideLayers('nlle','','show')" />
+						<area alt="" shape="rect" coords="306,209,509,317" href="#" onclick="MM_openBrWindow('cartePoly.html','','width=800,height=600')" />
+					</map>
+				</p>
+			</div>
+		</div>
+		<p>
+			<map name="Map" id="Map">
+				<area alt="" shape="rect" coords="284,123,429,171" href="#" />
+				<area alt="" shape="rect" coords="529,396,611,422" href="#" />
+				<area alt="" shape="rect" coords="221,363,268,391" href="#" />
+				<area alt="" shape="rect" coords="159,458,244,525" href="#" />
+				<area alt="" shape="rect" coords="237,305,286,334" href="#" />
+				<area alt="" shape="rect" coords="320,280,523,388" href="#" />
+			</map>
+		</p>
+
+		<p>
+			<map name="Map2" id="Map2">
+				<area alt="" shape="rect" coords="697,7,733,36" href="#" onclick="MM_showHideLayers('Layer1','','hide')" />
+			</map>
+		</p>
+		
+		<p>
+			<map name="Map3" id="Map3">
+				<area alt="" shape="rect" coords="318,245,423,315" href="#" />
+				<area alt="" shape="rect" coords="501,40,782,155" href="#" />
+				<area alt="" shape="rect" coords="463,182,729,351" href="#" />
+				<area alt="" shape="rect" coords="266,372,504,463" href="#" />
+				<area alt="" shape="rect" coords="537,371,766,454" href="#" />
+			</map>
+		</p>
+
+		<p>
+			<map name="Map4" id="Map4">
+				<area alt="" shape="rect" coords="693,4,736,38" href="#" onclick="MM_showHideLayers('tonga','','hide')" />
+			</map>
+		</p>
+
+		<p>
+			<map name="Map5" id="Map5">
+				<area alt="" shape="rect" coords="698,6,734,38" href="#" onclick="MM_showHideLayers('nlle','','hide')" />
+			</map>
+		</p>
+
+		<p>
+			<map name="Map6" id="Map6">
+				<area alt="" shape="rect" coords="694,5,733,34" href="#" onclick="MM_showHideLayers('hawaii','','hide')" />
+			</map>
+		</p>
+
+		<p>
+			<map name="Map7" id="Map7">
+				<area alt="" shape="rect" coords="701,2,738,34" href="#" onclick="MM_showHideLayers('paques','','hide')" />
+			</map>
+		</p>
+
+		<p>
+			<map name="Map8" id="Map8">
+				<area alt="" shape="rect" coords="697,3,734,38" href="#" onclick="MM_showHideLayers('samoa','','hide')" />
+			</map>
+		</p>
+	</body>
+</html>

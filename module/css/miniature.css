@@ -1,0 +1,57 @@
+html, body {
+	background: #CABD9A;
+}
+
+body {
+	font-family: "Trebuchet MS", Verdana, "Lucida Grande", Tahoma, Helvetica, Sans-Serif;
+	font-size: 85%;
+}
+
+div#galerie {
+	width: 427px ;
+	padding: 0;
+	margin: 15px auto 10px auto;
+}
+		
+dl#photo {
+	margin: 0;
+	margin-bottom: 8px;
+}
+		
+dl#photo dd {
+	margin: 0;
+}
+		
+dl#photo img {
+	border: none;
+}
+
+ul#galerie_mini {
+	margin: 0;
+	padding: 0;
+	list-style-type: none;
+	float: left;
+	width: 427px;
+}
+
+html>body ul#galerie_mini {
+	float: none;
+	overflow: hidden;
+}
+		
+ul#galerie_mini li {
+	float: left;
+	margin-left: 10px;
+}
+		
+ul#galerie_mini li a img {
+	margin: 2px 1px;
+	border: none;
+}
+
+#galerie #texteExplicatif {
+	clear: both;
+	color: #000066;
+	text-align: center;
+	margin-top: 30px;
+} 

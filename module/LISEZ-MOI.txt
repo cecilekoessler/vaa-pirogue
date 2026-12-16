@@ -1,0 +1,42 @@
+﻿VA'A, LA PIROGUE POLYNÉSIENNE
+Exposition virtuelle du Musée de Tahiti et des îles, mise en ligne par le musée du quai Branly
+Version restaurée en décembre 2026 d'après les archives du web (web.archive.org, captures de 2006 à 2008)
+
+POUR L'OUVRIR
+1. Extraire tout le ZIP dans un dossier.
+2. Double-cliquer sur index.html. Aucun plug-in ni connexion Internet n'est nécessaire.
+Le son démarre au premier clic : les navigateurs actuels ne le laissent plus partir tout seul.
+
+CRÉDITS (page conception.html)
+Conception, texte : Tara Hiquily, Muriel Glaunec, Hiriata Millaud
+Création et réalisation technique : Cécile Koessler
+Conformité XHTML 1.0 Strict et CSS2 : leplanB
+Licence indiquée : Creative Commons BY-NC-SA 2.0 France
+Les photographies et gravures portent leurs propres crédits dans les pages.
+
+CE QUI EST D'ORIGINE, SANS AUCUNE MODIFICATION
+Les images, les 6 musiques MP3, les 2 PDF, les feuilles de style, le script de la galerie
+et les 7 fichiers Flash, conservés à leur place même s'ils ne servent plus.
+
+CE QUI A CHANGÉ DANS LES 36 PAGES
+- Encodage des caractères converti en UTF-8. Les textes sont inchangés.
+- Le lecteur de son Flash est remplacé par un équivalent (dossier restauration),
+  avec les dessins et l'emplacement des boutons relevés dans le fichier d'origine.
+- Page d'entrée : la phrase qui demandait d'installer Flash Player 8 est remplacée
+  par une mention de la restauration.
+- Si le navigateur bloque les fenêtres, elles s'ouvrent à l'intérieur de la page.
+- Carte du Pacifique : l'image samoa.jpg manquait déjà en 2006 et aucun lien
+  n'y menait. Son appel a été retiré.
+
+CE QUI MANQUE ET POURQUOI
+Le module a été mis en ligne en 2006. Les sites qui l'hébergeaient (modules.quaibranly.fr
+et chez.mana.pf) ne répondent plus et leurs liens sont rompus. Cette version vient donc
+des archives du web, qui n'avaient pas tout conservé.
+- La vidéo des fouilles de Fa'ahia (page pirogues/fouillesSousLeVent.html), appelée Pah.flv.
+  Les recherches menées pour la retrouver n'ont pas abouti. Une légende l'explique à sa place.
+  Si elle réapparaît un jour : la convertir en MP4, la nommer Pah.mp4 (P majuscule)
+  et la placer dans le dossier pirogues. Elle remplacera la légende.
+- La carte des Samoa (samoa.jpg), déjà absente du site en 2006. Aucun lien n'y menait.
+
+NON VÉRIFIÉ
+Les adresses e-mail et le lien leplanb.pf datent de 2006.

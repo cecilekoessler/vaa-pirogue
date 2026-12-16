@@ -1,0 +1,134 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="fr" lang="fr">
+	<head>
+		<meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/>
+		<title>Carte Polynésie française</title>
+		<link rel="stylesheet" type="text/css" href="css/style.css" />
+		<script type="text/JavaScript">
+			<!--
+			function MM_reloadPage(init) {  //reloads the window if Nav4 resized
+			  if (init==true) with (navigator) {if ((appName=="Netscape")&&(parseInt(appVersion)==4)) {
+				document.MM_pgW=innerWidth; document.MM_pgH=innerHeight; onresize=MM_reloadPage; }}
+			  else if (innerWidth!=document.MM_pgW || innerHeight!=document.MM_pgH) location.reload();
+			}
+			MM_reloadPage(true);
+
+			function MM_findObj(n, d) { //v4.01
+			  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+				d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+			  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+			  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+			  if(!x && d.getElementById) x=d.getElementById(n); return x;
+			}
+
+			function MM_showHideLayers() { //v6.0
+			  var i,p,v,obj,args=MM_showHideLayers.arguments;
+			  for (i=0; i<(args.length-2); i+=3) if ((obj=MM_findObj(args[i]))!=null) { v=args[i+2];
+				if (obj.style) { obj=obj.style; v=(v=='show')?'visible':(v=='hide')?'hidden':v; }
+				obj.visibility=v; }
+			}
+			-->
+		</script>
+		<script type="text/javascript" src="restauration/restauration.js"></script>
+	</head>
+
+	<body>
+		<div id="cartePolynesie">
+			<div id="poly">
+				<img src="images/cartes/carte-polynesie.jpg" alt="Carte de la polynésie" usemap="#Map4" />
+				<div id="tuamotu">
+					<img src="images/cartes/tuamotu.jpg" alt="Carte des Tuamotu" usemap="#Map5" />
+				</div>
+				<div id="australes">
+					<img src="images/cartes/australes.jpg" alt="Carte des Australes" usemap="#Map6" />
+				</div>
+				<div id="marquises">
+					<img src="images/cartes/marquises.jpg" alt="Carte des Marquises" usemap="#Map7" />
+				</div>
+				<div id="gambier">
+					<img src="images/cartes/gambier.jpg" alt="Carte des Gambier" usemap="#Map8" />
+				</div>
+				<div id="tahiti">
+					<img src="images/cartes/tahiti.jpg" alt="Carte de Tahiti" usemap="#Map9" />
+				</div>
+				<p>
+					<map name="MapMap" id="MapMap">
+						<area shape="rect" coords="284,123,429,171" href="#" alt="" />
+						<area shape="rect" coords="529,396,611,422" href="#" alt="" />
+						<area shape="rect" coords="221,363,268,391" href="#" alt="" />
+						<area shape="rect" coords="159,458,244,525" href="#" alt="" />
+						<area shape="rect" coords="237,305,286,334" href="#" alt="" />
+						<area shape="rect" coords="320,280,523,388" href="#" alt="" /> 
+					</map>
+				</p>
+			</div>
+		</div>
+
+		<p>
+			<map name="Map" id="Map">
+				<area shape="rect" coords="284,123,429,171" href="#" alt="" />
+				<area shape="rect" coords="529,396,611,422" href="#" alt="" />
+				<area shape="rect" coords="221,363,268,391" href="#" alt="" />
+				<area shape="rect" coords="159,458,244,525" href="#" alt="" />
+				<area shape="rect" coords="237,305,286,334" href="#" alt="" />
+				<area shape="rect" coords="320,280,523,388" href="#" alt="" />
+			</map>
+		</p>
+
+		<p>
+			<map name="Map2" id="Map2">
+				<area shape="rect" coords="697,7,733,36" href="#" onclick="MM_showHideLayers('Layer1','','hide')" alt="" />
+			</map>
+		</p>
+
+		<p>
+			<map name="Map3" id="Map3">
+				<area shape="rect" coords="318,245,423,315" href="#" alt="" />
+				<area shape="rect" coords="501,40,782,155" href="#" alt="" />
+				<area shape="rect" coords="463,182,729,351" href="#" alt="" />
+				<area shape="rect" coords="266,372,504,463" href="#" alt="" />
+				<area shape="rect" coords="537,371,766,454" href="#" alt="" />
+			</map>
+		</p>
+
+		<p>
+			<map name="Map4" id="Map4">
+				<area shape="rect" coords="75,151,268,237" href="#" onclick="MM_showHideLayers('tahiti','','show')" alt="" />
+				<area shape="rect" coords="481,12,711,98" href="#" onclick="MM_showHideLayers('marquises','','show')" alt="" />
+				<area shape="rect" coords="306,104,501,190" href="#" onclick="MM_showHideLayers('tuamotu','','show')" alt="" />
+				<area shape="rect" coords="585,370,813,460" href="#" onclick="MM_showHideLayers('gambier','','show')" alt="" />
+				<area shape="rect" coords="22,390,274,492" href="#" onclick="MM_showHideLayers('australes','','show')" alt="" />
+			</map>
+		</p>
+
+		<p>
+			<map name="Map5" id="Map5">
+				<area shape="rect" coords="692,5,735,38" href="#" onclick="MM_showHideLayers('tuamotu','','hide')" alt="" />
+			</map>
+		</p>
+
+		<p>
+			<map name="Map6" id="Map6">
+				<area shape="rect" coords="697,4,732,36" href="#" onclick="MM_showHideLayers('australes','','hide')" alt="" />
+			</map>
+		</p>
+
+		<p>
+			<map name="Map7" id="Map7">
+				<area shape="rect" coords="696,1,733,38" href="#" onclick="MM_showHideLayers('marquises','','hide')" alt="" />
+			</map>
+		</p>
+
+		<p>
+			<map name="Map8" id="Map8">
+				<area shape="rect" coords="698,6,732,35" href="#" onclick="MM_showHideLayers('gambier','','hide')" alt="" />
+			</map>
+		</p>
+
+		<p>
+			<map name="Map9" id="Map9">
+				<area shape="rect" coords="693,2,733,38" href="#" onclick="MM_showHideLayers('tahiti','','hide')" alt="" />
+			</map>
+		</p>
+	</body>
+</html>

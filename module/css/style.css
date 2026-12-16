@@ -1,0 +1,891 @@
+html {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	background: #000066;
+	font-family: "Trebuchet MS", Verdana, "Lucida Grande", Tahoma, Helvetica, Sans-Serif;
+	font-size: 85%;
+	width: 100%;
+}
+
+a {
+	outline: none;
+}
+
+html>body #page {
+	min-width: 820px;
+	width: auto;
+}
+
+#enteteAccueil {
+	width: 100%;
+	height: 95px;
+	background: #010066 url(../images/enteteVaa.jpg) top left no-repeat;
+}
+
+#enteteAccueil #texteAccueil {
+	margin: 0;
+	padding: 0;
+	background: url(../images/enteteAccueil.gif) 0px 60px repeat-x;
+	height: 93px;
+	margin-left: 210px;
+}
+
+#entete {
+	background: #010066 url(../images/enteteVaa.jpg) top left no-repeat;
+	width: 100%;
+	height: 93px;
+}
+
+#blocContenuAccueil {
+	height: 460px;
+	background: #000066 url(../images/accueil.jpg) no-repeat;
+	color: #C3BD9A;
+	border: 1px solid #000066; /* Resoud un bug */
+	height: 460px;
+}
+
+html>body #blocContenuAccueil {
+	min-height: 460px;
+	height: auto;
+}
+
+#blocContenuAccueil p {
+	color: #C3BD9A;
+	width: 485px;
+	font-size: 0.9em;
+	line-height: 15px;
+	margin-top: 280px;
+	margin-left: 110px;
+	font-weight: bold;
+}
+
+#blocContenuAccueil a#lienImage {
+	top: 460px;
+	left: 5px;
+}
+
+#blocContenuAccueil a {
+	color: #C3BD9A;
+	position: absolute;
+	text-decoration: none;
+	display: block;
+}
+
+#blocContenuAccueil a:hover {
+	background: none; 
+}
+
+#blocContenuAccueil a span {
+	display: block;
+	position: relative;
+}
+
+#blocContenuAccueil a .lienNormal {
+	display: block;
+	font-style: italic;
+	font-weight: bold;
+	letter-spacing: -1px;
+}
+
+#blocContenuAccueil a .lienHover {
+	display: none;
+}
+
+#blocContenuAccueil a:hover span.lienNormal {
+	display: none;
+}
+
+#blocContenuAccueil a:hover .lienHover {
+	display: block;
+	font-weight: bold;
+}
+
+/**** Placement des liens dans la page accueil ****/
+#blocContenuAccueil a#lienPirogue {
+	top: 215px;
+	left: 20px;
+	width: 250px;
+	height: 100px;
+	z-index: 1;
+}
+
+html>body #blocContenuAccueil a#lienPirogue {
+	top: 215px;
+}
+
+#blocContenuAccueil a#lienPirogue span {
+	padding-left: 35px;
+	top: 2px;
+}
+
+#blocContenuAccueil a#lienReveillons {
+	left: 220px;
+	top: 140px;
+	width: 180px;
+	height: 100px;
+	z-index: 2;
+}
+
+#blocContenuAccueil a#lienReveillons span {
+	text-align: right;
+	top: 20px;
+}
+
+#blocContenuAccueil a#lienNaviguons {
+	left: 405px;
+	top: 100px;
+	width: 200px;
+	height: 220px;
+}
+
+#blocContenuAccueil a#lienNaviguons span {
+	top: 165px;
+	text-align: center;
+	padding-left: 20px;
+}
+
+#blocContenuAccueil a#lienPagaie {
+	top: 170px;
+	left: 630px;
+	width: 160px;
+	height: 170px;
+}
+
+#blocContenuAccueil a#lienPagaie span {
+	top: 150px;
+	text-align: right;
+}
+
+#blocContenuAccueil a#lienRamons {
+	top: 360px;
+	left: 600px;
+	width: 200px;
+	height: 200px;
+}
+
+#blocContenuAccueil a#lienRamons span {
+	top: 140px;
+	padding-left: 30px;
+}
+
+/**** Fin placement des liens dans la page accueil ****/
+
+#blocContenuAccueil a#lienImage {
+	height: 130px;
+	width: 70px;
+	display: block;
+	position: absolute;
+}
+
+a#lienImage img {
+	border: none;
+}
+
+#blocContenu {
+	background: #C3BD9B url(../images/fond_pirogue.jpg) no-repeat 100% 100%;
+	width: 100%;
+}
+
+.contenu {
+	width: 790px;
+	border: 1px solid #C3BD9B; /* Corrige un bug */
+	height: 460px;
+}
+
+html>body .contenu {
+	min-height: 460px;
+	height: auto;
+}
+
+#contenuPirogue {
+	background: #C3BD9B url(../images/pirogue.jpg) no-repeat;
+}
+
+#contenuHerminette {
+	background: #C3BD9B url(../images/herminette.jpg) no-repeat;
+}
+
+#contenuNaviguons {
+	background: #C3BD9B url(../images/naviguons.jpg) no-repeat;
+}
+
+#contenuPagaie {
+	background: #C3BD9B url(../images/pagaie.jpg) no-repeat;
+}
+
+#contenuRamons {
+	background: #C3BD9B url(../images/ramons.jpg) no-repeat;
+}
+
+.contenu p {
+	width: 465px;
+	color: #000066;
+	font-size: 0.9em;
+	font-weight: bold;
+	text-align: left;
+	line-height: 15px;
+}
+
+.contenu a {
+	position: absolute;
+	color: #71331C;
+	text-decoration: none;
+	display: block;
+	font-weight: bold;
+	letter-spacing: -1px;
+	font-style: italic;
+	line-height: 12px;
+}
+
+.contenu a span {
+	display: block;
+	position: relative;
+	cursor: pointer;
+}
+
+/**** Positionnement des liens pour la page pirogues.html ****/
+#contenuPirogue p {
+	margin-top: 250px;
+	margin-left: 75px;
+}
+
+#contenuPirogue a#lienImage {
+	top: 520px;
+	left: 0px;
+}
+
+#contenuPirogue a#fouilles {
+	top: 120px;
+	left: 10px;
+	width: 100px;
+	height: 200px;
+}
+
+#contenuPirogue a#fouilles span {
+	top: 170px;
+	text-align: right;
+}
+
+#contenuPirogue a#vestiges {
+	top: 160px;
+	left: 135px;
+	width: 120px;
+	height: 120px;
+}
+
+#contenuPirogue a#vestiges span {
+	top: 100px;
+}
+
+#contenuPirogue a#pirogueTuam {
+	top: 145px;
+	left: 260px;
+	width: 170px;
+	height: 100px;
+}
+
+#contenuPirogue a#pirogueTuam span {
+	top: 40px;
+	text-align: left;
+}
+
+html>body #contenuPirogue a#pirogueTuam span {
+	top: 55px;
+}
+
+#contenuPirogue a#pirogueMarqu {
+	top: 120px;
+	left: 460px;
+	width: 200px;
+	height: 80px;
+}
+
+#contenuPirogue a#pirogueMarqu span {
+	top: 40px;
+	width: 80px;
+	text-align: right;
+}
+
+#contenuPirogue a#pirogueSoc {
+	top: 250px;
+	left: 350px;
+	width: 320px;
+	height: 80px;
+}
+
+html>body #contenuPirogue a#pirogueSoc {
+	top: 260px;
+}
+
+#contenuPirogue a#pirogueSoc span {
+	width: 120px;
+	top: 35px;
+	left: 70px;
+}
+
+#contenuPirogue a#pirogueAutres {
+	top: 347px;
+	left: 530px;
+	width: 170px;
+	height: 70px;
+}
+
+#contenuPirogue a#pirogueAutres span {
+	top: 40px;
+	text-align: right;
+}
+
+#contenuPirogue a#pirogueAustr {
+	top: 435px;
+	left: 540px;
+	width: 220px;
+	height: 95px;
+}
+
+#contenuPirogue a#pirogueAustr span {
+	width: 100px;
+	top: 65px;
+	text-align: right;
+}
+/**** Fin positionnement des liens de la page pirogues ****/
+
+
+/**** Positionnement des liens de la page herminette ****/
+#contenuHerminette p {
+	margin-top: 230px;
+	margin-left: 75px;
+}
+
+#contenuHerminette a#lienImage {
+	top: 440px;
+	left: 0px;
+}
+
+#contenuHerminette a#emmanchee {
+	top: 185px;
+	left: 40px;
+	width: 150px;
+	height: 130px;
+}
+
+#contenuHerminette a#emmanchee span {
+	width: 100px;
+	top: 85px;
+	text-align: right;
+}
+
+#contenuHerminette a#hache {
+	top: 160px;
+	left: 290px;
+	width: 180px;
+	height: 130px;
+}
+
+#contenuHerminette a#hache span {
+	width: 120px;
+	top: 95px;
+	text-align: right;
+}
+
+#contenuHerminette a#percoir {
+	top: 350px;
+	left: 520px;
+	width: 170px;
+	height: 130px;
+}
+
+#contenuHerminette a#percoir span {
+	width: 130px;
+	top: 100px;
+	text-align: right;
+}
+
+/**** Fin positionnement des liens de la page herminette ****/
+
+
+/**** Positionnement des liens de la page naviguons ****/
+#contenuNaviguons p {
+	margin-top: 230px;
+	margin-left: 75px;
+}
+
+#contenuNaviguons a#lienImage {
+	top: 515px;
+	left: 0px;
+}
+
+#contenuNaviguons a#hydro {
+	top: 180px;
+	left: 20px;
+	width: 200px;
+	height: 130px;
+}
+
+#contenuNaviguons a#hydro span {
+	width: 100px;
+	top: 85px;
+	text-align: right;
+	padding-bottom: 5px;
+}
+
+#contenuNaviguons a#nautique {
+	top: 110px;
+	left: 240px;
+	width: 200px;
+	height: 160px;
+}
+
+#contenuNaviguons a#nautique span {
+	width: 80px;
+	top: 65px;
+	text-align: right;
+	padding-bottom: 5px;
+}
+
+#contenuNaviguons a#vents {
+	top: 150px;
+	left: 480px;
+	width: 180px;
+	height: 190px;
+}
+
+#contenuNaviguons a#vents span {
+	top: 170px;
+	text-align: right;
+}
+
+#contenuNaviguons a#etoiles {
+	top: 380px;
+	left: 525px;
+	width: 150px;
+	height: 160px;
+}
+
+#contenuNaviguons a#etoiles span {
+	top: 140px;
+	text-align: center;
+}
+/**** Fin positionnement des liens de la page naviguons ****/
+
+
+/**** Positionnement des liens de la page pagaie ****/
+#contenuPagaie p {
+	margin-top: 250px;
+	margin-left: 75px;
+}
+
+#contenuPagaie a#lienImage {
+	top: 425px;
+	left: 0px;
+}
+
+#contenuPagaie a#pagaies {
+	top: 180px;
+	left: 20px;
+	width: 200px;
+	height: 130px;
+	z-index: 1;
+}
+
+#contenuPagaie a#pagaies span {
+	width: 120px;
+	top: 90px;
+	text-align: right;
+	padding-bottom: 5px;
+}
+
+#contenuPagaie a#ceremonielle {
+	top: 150px;
+	left: 140px;
+	width: 180px;
+	height: 130px;
+	z-index: 2;
+}
+
+#contenuPagaie a#ceremonielle span {
+	width: 110px;
+	top: 70px;
+	text-align: right;
+}
+
+#contenuPagaie a#gouvernail {
+	top: 140px;
+	left: 350px;
+	width: 150px;
+	height: 170px;
+}
+
+#contenuPagaie a#gouvernail span {
+	top: 150px;
+	text-align: center;
+}
+
+#contenuPagaie a#ecope {
+	top: 130px;
+	left: 500px;
+	width: 200px;
+	height: 150px;
+}
+
+#contenuPagaie a#ecope span {
+	top: 130px;
+	text-align: center;
+}
+
+#contenuPagaie a#ancre {
+	top: 360px;
+	left: 540px;
+	width: 160px;
+	height: 160px;
+}
+
+#contenuPagaie a#ancre span {
+	top: 140px;
+	text-align: center;
+}
+/**** Fin positionnement des liens de la page pagaie ****/
+
+
+/**** Positionnement des liens de la page ramons ****/
+#contenuRamons p {
+	margin-top: 230px;
+	margin-left: 75px;
+}
+
+#contenuRamons a#lienImage {
+	top: 485px;
+	left: 0px;
+}
+
+#contenuRamons a#teremata {
+	top: 180px;
+	left: 20px;
+	width: 220px;
+	height: 130px;
+}
+
+#contenuRamons a#teremata span {
+	width: 100px;
+	top: 110px;
+	text-align: center;
+}
+
+#contenuRamons a#origines {
+	top: 180px;
+	left: 260px;
+	width: 170px;
+	height: 140px;
+}
+
+#contenuRamons a#origines span {
+	top: 120px;
+	text-align: center;
+}
+
+#contenuRamons a#courses {
+	top: 160px;
+	left: 450px;
+	width: 140px;
+	height: 120px;
+}
+
+#contenuRamons a#courses span {
+	top: 100px;
+	text-align: center;
+}
+
+#contenuRamons a#maire {
+	top: 340px;
+	left: 520px;
+	width: 170px;
+	height: 190px;
+}
+
+#contenuRamons a#maire span {
+	width: 130px;
+	top: 170px;
+	text-align: right;
+}
+
+/**** Fin positionnement des liens de la page ramons ****/
+
+
+#entete ul {
+	list-style: none;
+	position: relative;
+	top: 70px;
+	margin-left: 210px;
+}
+
+html>body #entete ul {
+	margin-left: 180px;
+}
+
+#entete ul li {
+	margin-right: 3px;
+	display: inline;
+	color: #fff;
+	font-weight: bold;
+}
+
+#entete ul a {
+	color: #AFA979;
+	font-size: 11px;
+	text-decoration: none;
+	margin-bottom: 40px;
+	font-weight: bold;
+	padding-right: 3px;
+	text-transform: uppercase;
+}
+
+#entete ul a.lienRamons {
+	margin-bottom: 15px;
+}
+
+#entete ul a:hover {
+	color: #fff;
+}
+
+#entete ul a#lienSelectionne {
+	color: #fff;
+}
+
+#basPage {
+	background: url(../images/wakaVaka.jpg) repeat-x top left;
+}
+
+#basPage, #basPageAccueil {
+	color: #AFA979;
+	font-size: 11px;
+	height: 30px;
+	line-height: 30px;
+	padding-left: 10px;
+	padding-top: 20px;
+	margin-top: 15px;
+	text-transform: uppercase;
+	font-weight: bold;
+}
+
+#basPage a, #basPageAccueil a {
+	color: #AFA979;
+	text-decoration: none;	
+	display: block;
+	float: left;
+	text-transform: uppercase;
+}
+
+#basPage a:hover, #basPageAccueil a:hover {
+	font-size: 12px;
+	color: #fff;
+}
+
+#basPage a#lienAccueil, #basPageAccueil a#lienAccueil {
+	width: 60px;
+}
+
+#basPage a#lienContact, #basPageAccueil a#lienContact {
+	width: 70px;
+}
+
+#basPage a#lienCarteOceanie, #basPageAccueil a#lienCarteOceanie {
+	width: 180px;
+}
+
+#basPage a#lienPublication, #basPageAccueil a#lienPublication {
+	width: 90px;
+}
+
+#basPage a#lienPedagogique, #basPageAccueil a#lienPedagogique {
+	width: 150px;
+}
+
+#basPage a#lienJournalExpo, #basPageAccueil a#lienJournalExpo {
+	width: 140px;
+}
+
+#basPage #imgPdf, #basPageAccueil #imgPdf {
+	display: block;
+	float: left;
+	width: 24px;
+}
+
+#contenuConception {
+	text-align: center;
+	color: #C3BD9A;
+	margin-top: 50px;
+}
+
+#contenuConception h1 {
+	font-size: 1.4em;
+}
+
+#contenuConception a {
+	color: #C3BD9A;
+	text-decoration: none;
+}
+
+/************** Popup carte de la polynésie ********************/
+#cartePolynesie, #cartePacifique {
+	margin: 0;
+	margin-left: auto;
+	margin-right: auto;
+	margin-top: 25px;
+	height: 520px;
+}
+
+#cartePolynesie img, #cartePacifique img {
+	border: none;
+}
+
+#cartePacifique {
+	width: 760px;
+}
+
+#cartePolynesie {
+	width: 770px;
+}
+
+#cartePacifique #triangle {
+	z-index:1; 
+	visibility: visible;
+}
+
+#cartePacifique #tonga {
+	position: absolute; 
+	left: 0px;
+	top: 40px; 
+	margin-left: 18px; 
+	z-index:4; 
+	visibility: hidden;
+}
+
+html>body #cartePacifique #tonga {
+	margin-left: 25px;
+}
+
+#cartePacifique #nlle {
+	position: absolute; 
+	left: 0px;
+	top: 40px; 
+	margin-left: 18px; 
+	z-index:4; 
+	visibility: hidden;
+}
+
+html>body #cartePacifique #nlle {
+	margin-left: 25px;
+}
+
+#cartePacifique #hawaii {
+	position: absolute; 
+	left: 0px;
+	top: 40px; 
+	margin-left: 18px; 
+	z-index:4; 
+	visibility: hidden;
+}
+
+html>body #cartePacifique #hawaii {
+	margin-left: 25px;
+}
+
+#cartePacifique #paques {
+	position: absolute; 
+	left: 0px;
+	top: 40px; 
+	margin-left: 18px; 
+	z-index:4; 
+	visibility: hidden;
+}
+
+html>body #cartePacifique #paques {
+	margin-left: 25px;
+}
+
+#cartePacifique #samoa {
+	position: absolute; 
+	left: 0px;
+	top: 40px; 
+	margin-left: 18px; 
+	z-index:4; 
+	visibility: hidden;
+}
+
+html>body #cartePacifique #samoa {
+	margin-left: 25px;
+}
+
+#cartePolynesie #poly {
+	z-index:1; 
+	visibility: visible;
+	left: 15px;
+}
+
+#cartePolynesie #tuamotu {
+	position:absolute; 
+	top: 45px; 
+	left: 15px;
+	margin-left: 12px; 
+	z-index:4; 
+	visibility: hidden;
+}
+
+#cartePolynesie #australes {
+	 position:absolute; 
+	 top: 45px; 
+	 margin-left: 12px; 
+	 z-index:4; 
+	 visibility: hidden;
+	 left: 15px;
+}
+
+#cartePolynesie #marquises {
+	position:absolute; 
+	top: 45px; 
+	margin-left: 12px; 
+	z-index:4; 
+	visibility: hidden;
+	left: 15px;
+}
+
+#cartePolynesie #gambier {
+	 position:absolute; 
+	 top: 45px; 
+	 margin-left: 12px; 
+	 z-index:4; 
+	 visibility: hidden;
+	 left: 15px;
+}
+
+#cartePolynesie #tahiti {
+	position: absolute; 
+	top: 45px; 
+	margin-left: 12px; 
+	z-index:4; 
+	visibility: hidden;
+	left: 15px;
+}
+
+#son {
+	color: #AFA979;
+	overflow: hidden;
+}
+
+#son span {
+	display: block;
+	width: 50px;
+	float: left;
+	margin-top: 5px;
+	font-size: 11px;
+	text-align: right;
+}
+
+#son #objectSon {
+	float: left;
+	margin: 0;
+}
